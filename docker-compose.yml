@@ -78,7 +78,7 @@ services:
       - spark-net
     command: /opt/spark/bin/spark-class org.apache.spark.deploy.worker.Worker spark://spark-master:7077
     environment:
-      SPARK_WORKER_MEMORY:     2g
+      SPARK_WORKER_MEMORY:     5g
       SPARK_WORKER_CORES:      2
       SPARK_WORKER_WEBUI_PORT: 8081
     ports:
@@ -103,7 +103,7 @@ services:
       - spark-net
     command: /opt/spark/bin/spark-class org.apache.spark.deploy.worker.Worker spark://spark-master:7077
     environment:
-      SPARK_WORKER_MEMORY:     2g
+      SPARK_WORKER_MEMORY:     5g
       SPARK_WORKER_CORES:      2
       SPARK_WORKER_WEBUI_PORT: 8082
     ports:
